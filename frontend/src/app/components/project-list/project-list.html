@@ -1,0 +1,26 @@
+<div class="project-list">
+  <h2>Projects</h2>
+
+  <!-- Create project form -->
+  <div class="create-form">
+    <input
+      type="text"
+      placeholder="Project name"
+      [(ngModel)]="newProjectName"
+    />
+    <input
+      type="text"
+      placeholder="Description (optional)"
+      [(ngModel)]="newProjectDescription"
+    />
+    <button (click)="onCreateProject()">Add Project</button>
+  </div>
+
+  <!-- TODO: Show a "No projects yet." message when the projects array is empty -->
+
+  <!-- Project cards -->
+  <!-- TODO: Use *ngFor to loop over projects and render each one.
+       Each card should show: project.name, project.description
+       Include a [routerLink] to navigate to /projects/:id
+       Include a Delete button that calls onDeleteProject(project.id) -->
+</div>

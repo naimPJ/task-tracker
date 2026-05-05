@@ -1,0 +1,24 @@
+<!-- TODO: Show a loading state while project is null -->
+
+<div class="project-detail" *ngIf="project">
+  <h2>{{ project.name }}</h2>
+  <p>{{ project.description }}</p>
+
+  <h3>Tasks</h3>
+
+  <!-- Add task form -->
+  <div class="add-task-form">
+    <input type="text" placeholder="Task title" [(ngModel)]="newTaskTitle" />
+    <input type="text" placeholder="Description (optional)" [(ngModel)]="newTaskDescription" />
+    <button (click)="onAddTask()">Add Task</button>
+  </div>
+
+  <!-- TODO: Use *ngFor to display each task.
+       For each task show:
+         - A checkbox bound to task.completed that calls onToggleTask(task.id) on change
+         - The task title (apply a CSS class "completed" when task.completed is true)
+         - The task description
+         - A Delete button that calls onDeleteTask(task.id) -->
+
+  <!-- TODO: Show "No tasks yet." when tasks array is empty -->
+</div>
